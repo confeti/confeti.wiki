@@ -6,11 +6,12 @@
 
 * __develop__ - main branch, into which all _feature_ branches have to be merged via pull requests during the sprint
 * __main__ - release branch. At the end of each sprint _develop_ is merged into _main_ and then _main_ could be deployed
-* __feature__ - feature branches that contain only changes associated with a linked issue
+* __feature/__ - feature branches that contain only changes associated with a linked issue
+* __dev/__ - branches for development
 
     Naming:
 
-    `xy/#N-feature-short-description`, where x - a first letter of the first name, y - a first letter of the last name, N - an issue number
+    `<dev/feature>/<nickname>/#N-feature-name`, where N - an issue number
 
 ### Pull requests
 
