@@ -5,6 +5,7 @@
 ### Branches
 
 * __develop__ - main branch, into which all _feature_ branches have to be merged via pull requests during the sprint
+*__pre-release__ - branch for QA checks before release
 * __main__ - release branch. At the end of each sprint _develop_ is merged into _main_ and then _main_ could be deployed
 * __feature/__ - feature branches that contain only changes associated with a linked issue
 * __dev/__ - branches for development
